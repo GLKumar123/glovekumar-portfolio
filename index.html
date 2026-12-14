@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#080d1b">
 
-    <title>Something Better Is Coming | Website Migration</title>
+    <title>Private Infrastructure. Cloud-Native Performance. | Glove Kumar</title>
 
     <meta name="description"
-          content="Our website is migrating to a Kubernetes-powered environment with exciting new AI capabilities. Stay tuned for the launch.">
+          content="A self-managed, Kubernetes-powered on-premises platform with cloud-native capabilities, custom security, reliability, and AI innovation in progress.">
 
     <style>
         * {
@@ -96,6 +96,53 @@
             background: #4ade80;
             box-shadow: 0 0 12px #4ade80;
             animation: pulse 2s infinite;
+        }
+
+
+        .work-progress {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: -38px 0 48px;
+            padding: 13px 16px;
+            border: 1px solid rgba(251, 191, 36, 0.28);
+            border-radius: 12px;
+            background: rgba(245, 158, 11, 0.08);
+            color: #fcd34d;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .work-progress strong {
+            color: #fde68a;
+            letter-spacing: .08em;
+            white-space: nowrap;
+        }
+
+        .progress-track {
+            flex: 1;
+            height: 5px;
+            overflow: hidden;
+            border-radius: 99px;
+            background: rgba(148, 163, 184, 0.2);
+        }
+
+        .progress-track span {
+            display: block;
+            width: 38%;
+            height: 100%;
+            border-radius: inherit;
+            background: linear-gradient(90deg, #f59e0b, #38bdf8);
+            animation: progress-glow 2.8s ease-in-out infinite alternate;
+        }
+
+        @keyframes progress-glow {
+            from { opacity: .65; }
+            to { opacity: 1; }
+        }
+
+        .eyebrow .work-tag {
+            color: #fcd34d;
         }
 
         /* Main announcement */
@@ -294,7 +341,7 @@
 
         .features {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 18px;
             margin-top: 85px;
         }
@@ -367,6 +414,15 @@
 
             header {
                 margin-bottom: 45px;
+            }
+
+            .work-progress {
+                flex-wrap: wrap;
+                margin: -20px 0 38px;
+            }
+
+            .progress-track {
+                flex-basis: 100%;
             }
 
             main {
@@ -455,13 +511,19 @@
 <div class="container">
 
     <header>
-        <div class="brand">glovekumarcloud.com<span>Website</span></div>
+        <div class="brand">glovekumarcloud.com <span>Platform</span></div>
 
         <div class="status">
             <span class="status-dot"></span>
-            Migration in progress
+            Work in progress
         </div>
     </header>
+
+    <div class="work-progress" role="status" aria-live="polite">
+        <strong>WORK IN PROGRESS</strong>
+        <span>Infrastructure setup and platform development are underway.</span>
+        <div class="progress-track" aria-hidden="true"><span></span></div>
+    </div>
 
     <main>
 
@@ -469,32 +531,36 @@
 
             <div class="eyebrow">
                 <span>✦</span>
-                A new chapter begins
+                Private infrastructure. Cloud-native capabilities.
             </div>
 
             <h1>
-                We're building
-                <span class="gradient">something better.</span>
+                Private cloud.
+                <span class="gradient">Complete control.</span>
             </h1>
 
             <p class="description">
-                Our website is moving to a powerful
-                <strong>Kubernetes-powered cloud environment</strong>,
-                with exciting new
-                <strong>AI-powered features</strong> on the way.
+                We are building a <strong>self-managed, on-premises platform</strong>
+                powered by Kubernetes and enhanced with cloud-native capabilities.
+                The goal is to bring infrastructure closer to our workloads while
+                maintaining the flexibility of modern cloud technologies.
 
-                A smarter, faster, and more intelligent experience
-                is coming soon.
+                Expect greater control over compute, storage, networking, access,
+                security policies, deployments, and operations. We are also designing
+                for <strong>cost-aware resource usage</strong> — reducing reliance on
+                unnecessary always-on public-cloud services and using cloud capabilities
+                selectively when they provide clear value. AI-powered services and
+                automation are planned next.
             </p>
 
             <div class="coming-soon">
                 <span class="arrow">→</span>
-                Stay tuned. Something amazing is coming.
+                Platform engineering is underway. New capabilities will be introduced in stages.
             </div>
 
         </section>
 
-        <section class="visual" aria-label="Cloud and AI technology illustration">
+        <section class="visual" aria-label="On-premises infrastructure and cloud-native technology illustration">
 
             <div class="orbit"></div>
 
@@ -539,31 +605,31 @@
                 <div class="icon">☸</div>
                 <div>
                     Kubernetes
-                    <br><span>Cloud-native platform</span>
+                    <br><span>Container orchestration</span>
                 </div>
             </div>
 
             <div class="tech-card card-cloud">
                 <div class="icon">☁</div>
                 <div>
-                    Cloud
-                    <br><span>Scalable infrastructure</span>
+                    Hybrid-ready
+                    <br><span>Cloud-native capabilities</span>
                 </div>
             </div>
 
             <div class="tech-card card-ai">
                 <div class="icon">✦</div>
                 <div>
-                    AI Features
-                    <br><span>Intelligent experiences</span>
+                    AI & Automation
+                    <br><span>Planned capabilities</span>
                 </div>
             </div>
 
             <div class="tech-card card-secure">
                 <div class="icon">⌑</div>
                 <div>
-                    Security
-                    <br><span>Built for reliability</span>
+                    Security & Control
+                    <br><span>Custom policies and isolation</span>
                 </div>
             </div>
 
@@ -571,32 +637,42 @@
 
     </main>
 
-    <section class="features">
+    <section class="features" aria-label="Platform capabilities">
 
         <article class="feature">
             <div class="feature-icon">☸</div>
-            <h2>Cloud-Native Performance</h2>
+            <h2>On-Premises Infrastructure</h2>
             <p>
-                A modern Kubernetes environment designed
-                for scalability, resilience, and improved performance.
+                Dedicated compute, storage, and networking with direct
+                ownership and control over infrastructure resources.
             </p>
         </article>
 
         <article class="feature">
             <div class="feature-icon">✦</div>
-            <h2>AI-Powered Experiences</h2>
+            <h2>Cloud-Native Platform</h2>
             <p>
-                Discover smarter capabilities and intelligent
-                features designed to make your experience better.
+                Kubernetes orchestration, containerized workloads,
+                and automated deployment practices built for flexibility.
             </p>
         </article>
 
         <article class="feature">
             <div class="feature-icon">⛨</div>
-            <h2>Built for Reliability</h2>
+            <h2>Custom Security & Reliability</h2>
             <p>
-                A stronger foundation with improved infrastructure,
-                security, and a more dependable experience.
+                A controlled environment with tailored access, network
+                protection, workload isolation, monitoring, and recovery practices.
+            </p>
+        </article>
+
+        <article class="feature">
+            <div class="feature-icon">₹</div>
+            <h2>Cost-Aware Infrastructure</h2>
+            <p>
+                Make better use of owned compute and storage, right-size workloads,
+                and monitor resource consumption. Reduce avoidable always-on public-cloud
+                charges while using external cloud services selectively when they add value.
             </p>
         </article>
 
@@ -605,7 +681,7 @@
     <footer>
         <div>© <span id="year"></span> glovekumarcloud.com. All rights reserved.</div>
         <div>Powered by <strong>G Love Kumar</strong></div>
-        <div>Onboarded cloud <strong>Azure</strong></div>
+        <div>Infrastructure <strong>On-premises · Cloud-ready</strong></div>
     </footer>
 
 </div>

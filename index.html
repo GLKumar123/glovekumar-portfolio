@@ -9,7 +9,7 @@
     <title>Private Infrastructure. Cloud-Native Performance. | Glove Kumar</title>
 
     <meta name="description"
-          content="A self-managed, Kubernetes-powered on-premises platform with cloud-native capabilities, custom security, reliability, and AI innovation in progress.">
+          content="A self-managed, Kubernetes-powered on-premises platform with cloud-native capabilities, custom security, cost-aware operations, open-source technologies, and locally hosted AI capabilities.">
 
     <style>
         * {
@@ -341,7 +341,7 @@
 
         .features {
             display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 18px;
             margin-top: 85px;
         }
@@ -401,6 +401,14 @@
         @keyframes float {
             50% {
                 transform: translateY(-10px);
+            }
+        }
+
+        /* Tablet layout */
+
+        @media (min-width: 761px) and (max-width: 1020px) {
+            .features {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
         }
 
@@ -549,8 +557,9 @@
                 security policies, deployments, and operations. We are also designing
                 for <strong>cost-aware resource usage</strong> — reducing reliance on
                 unnecessary always-on public-cloud services and using cloud capabilities
-                selectively when they provide clear value. AI-powered services and
-                automation are planned next.
+                selectively when they provide clear value. A local AI layer — including <strong>local language models (LLMs),
+                private inference, and task-oriented AI agents</strong> — is also
+                part of the platform roadmap.
             </p>
 
             <div class="coming-soon">
@@ -620,8 +629,8 @@
             <div class="tech-card card-ai">
                 <div class="icon">✦</div>
                 <div>
-                    AI & Automation
-                    <br><span>Planned capabilities</span>
+                    Local AI & Agents
+                    <br><span>LLMs and intelligent workflows</span>
                 </div>
             </div>
 
@@ -673,6 +682,29 @@
                 Make better use of owned compute and storage, right-size workloads,
                 and monitor resource consumption. Reduce avoidable always-on public-cloud
                 charges while using external cloud services selectively when they add value.
+            </p>
+        </article>
+
+        <article class="feature">
+            <div class="feature-icon">⌘</div>
+            <h2>Open-Source First</h2>
+            <p>
+                Build with proven open-source tools to gain transparency, flexibility,
+                and freedom to customize the platform. Reduce dependency on proprietary
+                licensing and recurring subscriptions where practical, while choosing
+                paid services when they deliver clear value.
+            </p>
+        </article>
+
+        <article class="feature">
+            <div class="feature-icon">✧</div>
+            <h2>Open-Source AI & Intelligent Automation</h2>
+            <p>
+                Build an extensible AI ecosystem using locally hosted language models,
+                open-source AI frameworks, and intelligent agents. Integrate AI into
+                applications, automate workflows, and develop assistants for DevOps and
+                infrastructure operations. Maintain control over AI workloads, data,
+                and integrations, with the flexibility to use external AI services when needed.
             </p>
         </article>
 
